@@ -9,7 +9,7 @@ using System.Threading;
 using BadCalc_VeryBad;
 namespace BadCalcVeryBad
 {
-    class Program
+    static class Program
     {
         static void Main(string[] args)
         {

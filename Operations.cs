@@ -9,7 +9,8 @@ namespace BadCalc_VeryBad
 {
     public class Operations
     {
-        private double convertToDouble(string value)
+        private const double EPSILON = 1e-7;
+        private static double convertToDouble(string value)
         {
             double res = 0;
             try
@@ -39,7 +40,7 @@ namespace BadCalc_VeryBad
         {
             double value1 = convertToDouble(valueA);
             double value2 = convertToDouble(valueB);
-            if (value2 == 0) return value1 / (value2 + 0.0000001);
+            double divisor = Math.Abs(value2) < EPSILON ? EPSILON : value2;
             return value1 / value2;
         }
         public double Pow(string valueA, string valueB)
@@ -67,7 +68,7 @@ namespace BadCalc_VeryBad
             }
             return value1;
         }
-        public string operationToString(string operation)
+        public static string operationToString(string operation)
         {
             switch (operation)
             {

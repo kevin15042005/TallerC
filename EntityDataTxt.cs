@@ -11,7 +11,7 @@ namespace BadCalc_VeryBad
 {
     public class EntityDataTxt
     {
-        public ArrayList G = new ArrayList();
+        private ArrayList G = new ArrayList();
         public void SaveLastUse()
         {
             string contenido = string.Join(",", G.ToArray());
@@ -30,7 +30,7 @@ namespace BadCalc_VeryBad
                 Console.WriteLine(item);
             }
         }
-        public void AddNewLineHistory(string line)
+        public static void AddNewLineHistory(string line)
         {
             File.AppendAllText("history.txt", line + Environment.NewLine);
         }

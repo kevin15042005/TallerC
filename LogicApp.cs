@@ -90,7 +90,7 @@ namespace BadCalc_VeryBad
                         var tpl = Console.ReadLine();
                         Console.WriteLine("Enter user input:");
                         var uin = Console.ReadLine();
-                        globals.AddNewLineHistory(uin + " - " + tpl);
+                        EntityDataTxt.AddNewLineHistory(uin + " - " + tpl);
                         break;
                     case "9":
                         globals.ShowHistory();
@@ -112,10 +112,10 @@ namespace BadCalc_VeryBad
             }
             
         }
-        private void SaveHistoryAndShow(string valueA, string valueB, string option, double res)
+        private static void SaveHistoryAndShow(string valueA, string valueB, string option, double res)
         {
             Console.WriteLine("= " + res.ToString(CultureInfo.InvariantCulture));
-            globals.SaveHistoryLine(valueA, valueB, calc.operationToString(option), res);
+            globals.SaveHistoryLine(valueA, valueB, Operations.operationToString(option), res);
         }
             
     }
