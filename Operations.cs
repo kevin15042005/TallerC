@@ -24,26 +24,26 @@ namespace BadCalc_VeryBad
             }
             return res;
         }
-        public double AddTwoNumbers(string valueA, string valueB)
+        public static double AddTwoNumbers(string valueA, string valueB)
         {
             return convertToDouble(valueA) + convertToDouble(valueB);
         }
-        public double SubtractTwoNumbers(string valueA, string valueB)
+        public static double SubtractTwoNumbers(string valueA, string valueB)
         {
             return convertToDouble(valueA) - convertToDouble(valueB);
         }
-        public double MultiplyTwoNumbers(string valueA, string valueB)
+        public static double MultiplyTwoNumbers(string valueA, string valueB)
         {
             return convertToDouble(valueA) * convertToDouble(valueB);
         }
-        public double DivideTwoNumbers(string valueA, string valueB)
+        public static double DivideTwoNumbers(string valueA, string valueB)
         {
             double value1 = convertToDouble(valueA);
             double value2 = convertToDouble(valueB);
             double divisor = Math.Abs(value2) < EPSILON ? EPSILON : value2;
-            return value1 / value2;
+            return value1 / divisor;
         }
-        public double Pow(string valueA, string valueB)
+        public static double Pow(string valueA, string valueB)
         {
             double value1 = convertToDouble(valueA);
             double value2 = convertToDouble(valueB);
@@ -52,11 +52,11 @@ namespace BadCalc_VeryBad
             while (iterator > 0) { value3 *= value1; iterator--; }
             return value3;
         }
-        public double Module(string valueA, string valueB)
+        public static double Module(string valueA, string valueB)
         {
             return convertToDouble(valueA) % convertToDouble(valueB);
         }
-        public double TrySqrt(string value)
+        public static double TrySqrt(string value)
         {
             double value1 = convertToDouble(value);
             double value2 = value1;

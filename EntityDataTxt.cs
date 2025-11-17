@@ -11,21 +11,21 @@ namespace BadCalc_VeryBad
 {
     public class EntityDataTxt
     {
-        private ArrayList G = new ArrayList();
+        private ArrayList global = new ArrayList();
         public void SaveLastUse()
         {
-            string contenido = string.Join(",", G.ToArray());
+            string contenido = string.Join(",", global.ToArray());
             File.WriteAllText("leftover.tmp", contenido);
         }
         public void SaveHistoryLine(string valueA, string valueB, string operation, double res)
         {
             string line = valueA + "|" + valueB + "|" + operation + "|" + res.ToString("0.###############", CultureInfo.InvariantCulture);
             AddNewLineHistory(line);
-            G.Add(line);
+            global.Add(line);
         }
         public void ShowHistory()
         {
-            foreach (var item in G)
+            foreach (var item in global)
             {
                 Console.WriteLine(item);
             }

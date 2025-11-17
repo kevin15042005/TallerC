@@ -11,9 +11,8 @@ namespace BadCalc_VeryBad
 {
     public class LogicApp
     {
-        private static Operations calc = new Operations();
         private static EntityDataTxt globals = new EntityDataTxt();
-        public void init()
+        public static void init()
         {
             bool execute = true;
             while (execute)
@@ -58,31 +57,31 @@ namespace BadCalc_VeryBad
                 switch (option)
                 {
                     case "1":
-                        res = calc.AddTwoNumbers(valueA, valueB);
+                        res = Operations.AddTwoNumbers(valueA, valueB);
                         SaveHistoryAndShow(valueA, valueB, option, res);
                         break;
                     case "2":
-                        res = calc.SubtractTwoNumbers(valueA, valueB);
+                        res = Operations.SubtractTwoNumbers(valueA, valueB);
                         SaveHistoryAndShow(valueA, valueB, option, res);
                         break;
                     case "3":
-                        res = calc.MultiplyTwoNumbers(valueA, valueB);
+                        res = Operations.MultiplyTwoNumbers(valueA, valueB);
                         SaveHistoryAndShow(valueA, valueB, option, res);
                         break;
                     case "4":
-                        res = calc.DivideTwoNumbers(valueA, valueB);
+                        res = Operations.DivideTwoNumbers(valueA, valueB);
                         SaveHistoryAndShow(valueA, valueB, option, res);
                         break;
                     case "5":
-                        res = calc.Pow(valueA, valueB);
+                        res = Operations.Pow(valueA, valueB);
                         SaveHistoryAndShow(valueA, valueB, option, res);
                         break;
                     case "6":
-                        res = calc.Module(valueA, valueB);
+                        res = Operations.Module(valueA, valueB);
                         SaveHistoryAndShow(valueA,valueB, option, res);
                         break;
                     case "7":
-                        res = calc.TrySqrt(valueA);
+                        res = Operations.TrySqrt(valueA);
                         SaveHistoryAndShow(valueA, "0",option, res);
                         break;
                     case "8":

@@ -13,8 +13,7 @@ namespace BadCalcVeryBad
     {
         static void Main(string[] args)
         {
-            LogicApp logicApp = new LogicApp();
-            logicApp.init();
+            LogicApp.init();
         }   
     }
 }
