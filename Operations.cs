@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace BadCalc_VeryBad
 {
-    public class Operations
+    public static class Operations
     {
         private const double EPSILON = 1e-7;
         private static double convertToDouble(string value)

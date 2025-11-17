@@ -9,7 +9,7 @@ using System.IO;
 
 namespace BadCalc_VeryBad
 {
-    public class LogicApp
+    public static class LogicApp
     {
         private static EntityDataTxt globals = new EntityDataTxt();
         public static void init()

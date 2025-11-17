@@ -11,7 +11,7 @@ namespace BadCalc_VeryBad
 {
     public class EntityDataTxt
     {
-        private ArrayList global = new ArrayList();
+        private readonly ArrayList global = new ArrayList();
         public void SaveLastUse()
         {
             string contenido = string.Join(",", global.ToArray());
