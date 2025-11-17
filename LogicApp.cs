@@ -25,7 +25,7 @@ namespace BadCalc_VeryBad
                 // Inicialización del archivo AUTO_PROMPT.txt
                 try
                 {
-                    globals.InitialFile();
+                    EntityDataTxt.InitialFile();
                 }
                 // Se añade código a realizar al capturar la excepción
                 catch (Exception ex)
